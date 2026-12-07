@@ -417,8 +417,6 @@ button { font-family:inherit; cursor:pointer; border:none; background:none; colo
 .card-link:hover { color: var(--silver); gap:.75rem; }
 .card-link:hover i { transform: translate(2px,-2px); }
 
-.card-links { display:flex; flex-wrap:wrap; gap: .6rem 1.4rem; }
-
 /* tech stack */
 .tech-grid {
   display:grid;
